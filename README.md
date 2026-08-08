@@ -1,0 +1,1 @@
+This project retrieve information from local database which is used as context of LLM and using this context LLM produce the most accurate and relevant answer. This system is useful for generating specific question answers which are very local and useful for any institute and organization.
