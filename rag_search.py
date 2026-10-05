@@ -23,7 +23,7 @@ class RAGSearch:
 
         self.llm = ChatGroq(
             groq_api_key=api_key,
-            model_name="llama-3.1-8b-instant"
+            model_name="openai/gpt-oss-120b"
         )
 
         print("[INFO] Groq model initialized")
